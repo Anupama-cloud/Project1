@@ -1,0 +1,165 @@
+section.scrollbar{
+    overflow: hidden;
+}
+
+
+/* section part1 */
+#part1{
+    background-color: antiquewhite;
+    line-height: 1;
+  
+}
+#part2{
+    background-color:burlywood;
+    
+}
+.box3{
+    padding-top: 80px;
+    color:white;
+    padding-bottom: 15px;
+}
+.box2{
+    text-align: right;
+
+}
+.line{
+    background-color: white;
+    height: 2px;
+    width: 50%;
+}
+.link{
+    background-color: white;
+    text-decoration: none;
+    color:chocolate;
+    padding: 10px ;
+}
+.line2{
+    background-color:darkgrey;
+    height: 2px;
+    width: 15%;
+    margin: auto;
+}
+.box4{
+    text-align: center;
+    padding-bottom: 50px;
+}
+.link2{
+    color: chocolate;
+    border: 2px solid chocolate;
+    padding: 5px;
+    text-decoration: none;
+
+}
+#part3{
+    padding-top: 20px;
+}
+#part4{
+    background-color: rgb(207, 151, 77);
+    color: white;
+    padding: 50px 0;
+    margin: auto; 
+}
+.line3{
+    background-color:white;
+    height: 2px;
+    width: 30%;
+    margin: auto;
+    
+}
+#part5{
+    background-color: rgb(44, 42, 42);
+    color: white;
+    text-align: center;
+
+}
+.img1,.img2,.img3{
+    margin: auto;
+}
+.line4{
+    background-color: darkgrey;
+    height: 2px;
+    width: 10%;
+    margin: auto;
+}
+.box5{
+    text-align: center;
+}
+#part6{
+    min-height: 200px;
+    text-align: center;
+    background-color: white;
+    color: black;
+}
+.box7{
+   /* background-color: green; */
+   height: 200px;
+   margin-top: 10px;
+}
+#part7{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+#part4.tape{
+    border-radius: 25%;
+    background-color: azure;
+}
+#part8{
+    background-color: white;
+    color: darkgray;
+    height: 150px;
+    text-align: center;
+    margin-top: 10px;
+}
+.link3{
+    color: chocolate;
+}
+.img1{
+ border: 2px solid black;
+ height: 80px;
+ width: 80px;
+ border-radius: 50%;
+ text-align: center;
+ padding-top: 10px;
+}
+.triangle-down {
+	width: 0;
+	height: 0;
+	border-left: 20px solid transparent;
+	border-right: 20px solid transparent;
+	border-top: 40px solid  rgb(207, 151, 77);
+    margin: auto;
+}
+.img2{
+ border: 2px solid black;
+ height: 80px;
+ width: 80px;
+ border-radius: 50%;
+ text-align: center;
+ padding-top: 10px;
+}
+.img3{
+ border: 2px solid black;
+ height: 80px;
+ width: 80px;
+ border-radius: 50%;
+ text-align: center;
+ padding-top: 10px;
+}
+.pic5{
+    width: 100%;
+}
+@media(max-width:768px){
+    .box2,.box3{
+        text-align: center;
+    }
+    .line{
+        margin: auto;
+    }
+}
+@media(max-width:768px){
+    .pic5{
+       width: 250px;
+    }
+}
+
